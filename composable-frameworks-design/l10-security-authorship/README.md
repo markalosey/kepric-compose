@@ -1,0 +1,18 @@
+# L10 — Security & Authorship (the composable-frameworks stack's tenth layer)
+
+**The route:** `.plans/ideation/2026-12-08-l10-security-authorship/` (id `l10-security-authorship`, MPIR, full complexity, instance 1; status done; Q-SECURITY-AUTHORSHIP RULED 2026-12-09 — the adopt-all arc's seventh instance). **The stub:** arch §b.10 + §g's L10 stub (`layered-architecture.md` line 230).
+
+**The lane's artifacts (this directory):**
+
+- `security-authorship-census.md` — 440 lines (tansa; the head silence definition-pinned; the escape-by-default silence at source; the flavor law sharpened three ways; the 2026 exposure wave; 45+6 measured rows; the 25-row license table; G-1..G-11).
+- `understand-security-authorship.md` — 415 lines (rikai; L10-RP-1..6 staged with both directions priced, 18 declined alternatives; N-L10-1..6 routed; the gaps graded; the hand-off record with the seven owed compositions).
+- `synthesize/security-authorship.md` — 497 lines (togo; the six adopted as ONE security case with a spine — the claim, three bounds made mechanical, the measurement, the standing guard; the two staged readings; the Q-sheet's 14 entries; §e THE CHECKPOINT RULINGS).
+- `assess-security-authorship.md` — 358 lines (hyoka; the verdict ADVANCE; twelve citation clusters zero refuting; the mechanical battery ten joints zero failed; L10-HY-1..3 each with its line-edit cure, every composition standing whole).
+
+**THE LAYER, ruled whole (2026-12-09):** the platform is safe for untrusted conversational authorship **BY CLASS** — the claim carrying its own three-way scope (semantic-harm open; flavor law standing; deployment bill lateral), **TRUE BY STRUCTURE** — with its bounds made mechanical (the per-flavor checklist's seven claim-ledger rows at {flavor, version, configuration}; the data-carriage closure — closed by enumeration vs closed by confinement — with the render contract's five lines as the template review's content; the review protocol's six surfaces as ONE design on §d.2's pointing form), its measurement (the review-catch instrument: the L9 battery's permanent arms + the commissioned half, both never either/or, the two seeds at their grains, the three-stage launch with no threshold guessed), and its standing guard (the hatch's two-precondition gate with the placement discipline as its third clause and the perimeter-trust refusal at C-L12's law).
+
+**The placements ruled:** R-L10-1 the dual-carrier form (the canonical declaration at the doc-set's security-statement page; the about-surface pointer one sentence, points never paraphrases) · R-L10-2 the one-surface two-part form (ONE security statement: the claim + the posture ledger). **The riders ruled:** L10-HY-1 the citation key (spec §3.2, applied in-body at both sites) · L10-HY-2 the cross-route numbering gloss (carried at §e, the ruled quote verbatim) · L10-HY-3 the two version axes (the release; the pin — applied in-body at the anchorable sites, §e the record for the rest).
+
+**Routed outputs:** TO L12 three gifts (the class claim as the tenancy premise per C-L12; the declaration's lateral scope with the 2026 exposure numbers at the census's grades; the at-rest rows as posture evidence) · TO L11 nothing owed (the connector grain the admission contract's, already carried) · TO the build era (the checklist's re-verification cadence; the defect-class coding bounded by the three registers; the demand telemetry — the class's first first-party number; the per-surface attribution with the dialog-frequency risk the first question; the security statement's authoring; N-L10-1's commissioned half staged in three phases against the arms' accumulation).
+
+**Wave 4's remaining routes:** L11 (integration & connectors), L12 (hosting & tenancy — the L10 gifts its routed inputs).
